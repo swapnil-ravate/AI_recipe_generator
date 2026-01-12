@@ -1,0 +1,76 @@
+/* Indian Food Banner */
+.indian-food-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.indian-banner {
+    background: linear-gradient(135deg, #FF6B35 0%, #FF8A50 100%);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-xl);
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.indian-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.indian-banner::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -5%;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.indian-banner h2 {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: var(--spacing-xs);
+    position: relative;
+    z-index: 1;
+}
+
+.indian-banner p {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.125rem;
+    margin-bottom: var(--spacing-md);
+    position: relative;
+    z-index: 1;
+}
+
+.indian-banner .btn {
+    background-color: white;
+    color: var(--color-primary);
+    position: relative;
+    z-index: 1;
+    font-weight: 600;
+}
+
+.indian-banner .btn:hover {
+    background-color: var(--color-bg);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+    .indian-banner h2 {
+        font-size: 1.75rem;
+    }
+
+    .indian-banner p {
+        font-size: 1rem;
+    }
+}

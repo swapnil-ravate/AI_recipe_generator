@@ -1,0 +1,179 @@
+.generate-header {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.generate-header h1 {
+    margin-bottom: var(--spacing-xs);
+}
+
+.generate-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-xl);
+    align-items: start;
+}
+
+.generate-form {
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+}
+
+.form-section {
+    margin-bottom: var(--spacing-md);
+}
+
+.form-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text);
+}
+
+.ingredient-input {
+    display: flex;
+    gap: var(--spacing-xs);
+}
+
+.ingredient-input input {
+    flex: 1;
+}
+
+.ingredient-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-sm);
+}
+
+.ingredient-tag {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+    padding: 0.5rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.ingredient-tag button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    transition: opacity var(--transition-fast);
+}
+
+.ingredient-tag button:hover {
+    opacity: 0.7;
+}
+
+.dietary-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+}
+
+.dietary-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color);
+    background-color: var(--color-bg);
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.dietary-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.dietary-btn.active {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: white;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-sm);
+}
+
+.generate-btn {
+    width: 100%;
+    margin-top: var(--spacing-sm);
+}
+
+.generate-result {
+    position: sticky;
+    top: 100px;
+}
+
+.result-card {
+    animation: slideUp 0.4s ease;
+}
+
+.recipe-details {
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+    margin-top: var(--spacing-md);
+}
+
+.recipe-details h3 {
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text);
+}
+
+.ingredients-list,
+.instructions-list {
+    padding-left: 1.5rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+}
+
+.ingredients-list li,
+.instructions-list li {
+    margin-bottom: 0.5rem;
+}
+
+.empty-state {
+    background-color: var(--color-bg-secondary);
+    border: 2px dashed var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 4rem 2rem;
+    text-align: center;
+    color: var(--color-text-muted);
+}
+
+.empty-state-icon {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+    opacity: 0.5;
+}
+
+@media (max-width: 968px) {
+    .generate-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .generate-result {
+        position: static;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,31 @@
+.rating-stars {
+    display: flex;
+    align-items: center;
+    gap: 0.125rem;
+}
+
+.star {
+    line-height: 1;
+}
+
+.star-full {
+    color: #FFC107;
+}
+
+.star-half {
+    background: linear-gradient(90deg, #FFC107 50%, var(--color-text-muted) 50%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.star-empty {
+    color: var(--color-text-muted);
+}
+
+.rating-value {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+    margin-left: 0.25rem;
+}
